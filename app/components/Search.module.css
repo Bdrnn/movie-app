@@ -1,0 +1,14 @@
+.search {
+    display: flex;
+    gap: 8px;
+    max-width: 400px;
+    width: 100%;
+    margin: 30px auto 24px;
+    background-color: rgb(48, 48, 48);
+    padding: 2px 5px;
+    border-radius: 8px;
+    outline: none;
+
+}
+
+.wrapper {}

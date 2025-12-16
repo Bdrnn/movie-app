@@ -1,0 +1,53 @@
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.meta {
+    display: flex;
+    gap: 20px;
+    color: rgb(172, 172, 172);
+}
+
+.rating {
+    color: rgb(255, 187, 0);
+}
+
+.details {
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+.back {
+    position: absolute;
+    left: 90%;
+    bottom: 90%;
+    border: 1px solid white;
+    padding: 2px 5px;
+    border-radius: 8px;
+}
+
+.back:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+@media (max-width: 1281px) {}
+
+@media (max-width: 640px) {
+    .container {
+        display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+    }
+
+    .back {
+        position: inherit;
+    }
+}
+
+@media (max-width: 431px) {}
